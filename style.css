@@ -1,0 +1,29 @@
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    color: red;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card {
+    background-color: white;
+    border: 2px solid red;
+    padding: 16px;
+    border-radius: 10px;
+    width: 220px;
+}
+
+.card p {
+    margin: 6px 0;
+}
